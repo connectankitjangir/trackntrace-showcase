@@ -7,7 +7,7 @@
 [![Sectors](https://img.shields.io/badge/Sectors-Hotels%20%26%20Residential%20Societies-0369a1)](#project-overview)
 [![Live](https://img.shields.io/badge/Website-trackntracepro.com-2563eb)](https://trackntracepro.com)
 
-**Client:** GenCorp  
+**Client:** Ginete Corp  
 **Website:** [https://trackntracepro.com](https://trackntracepro.com)
 
 **TrackNTrace** is a preventive maintenance and asset operations tracking platform serving **1,000+ users** across **hotels and residential societies**, connecting operations managers and field staff through structured scheduling, task tracking, service history, and maintenance reporting.

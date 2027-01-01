@@ -2,7 +2,7 @@
 
 ## Summary
 
-**TrackNTrace** (built for **GenCorp**, live at [https://trackntracepro.com](https://trackntracepro.com)) is a preventive maintenance and asset operations tracking platform serving **1,000+ users** across **hotels and residential societies**.
+**TrackNTrace** (built for **Ginete Corp**, live at [https://trackntracepro.com](https://trackntracepro.com)) is a preventive maintenance and asset operations tracking platform serving **1,000+ users** across **hotels and residential societies**.
 
 ---
 
