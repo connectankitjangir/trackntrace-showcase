@@ -1,8 +1,8 @@
-# TrackNTrace — Preventive Maintenance & Asset Operations Tracking Case Study
+# TrackNTrace — Preventive Maintenance & Asset Operations Tracking Showcase
 
-> **Documentation-Only Public Case Study** · Client project — no proprietary source code, private APIs, credentials, internal schemas, or confidential client data are published in this repository.
+> **Documentation-Only Public Showcase** · Client project — no proprietary source code, private APIs, credentials, internal schemas, or confidential client data are published in this repository.
 
-[![Type](https://img.shields.io/badge/Type-Product%20Case%20Study-1e3a8a)](#project-overview)
+[![Type](https://img.shields.io/badge/Type-Product%20Showcase-1e3a8a)](#project-overview)
 [![Users](https://img.shields.io/badge/Scale-1%2C000%2B%20Users-166534)](#business-impact)
 [![Sectors](https://img.shields.io/badge/Sectors-Hotels%20%26%20Residential%20Societies-0369a1)](#project-overview)
 [![Live](https://img.shields.io/badge/Website-trackntracepro.com-2563eb)](https://trackntracepro.com)
@@ -99,7 +99,7 @@ See [documentation/MAINTENANCE_WORKFLOWS.md](./documentation/MAINTENANCE_WORKFLO
 
 ## Technology Stack Note
 
-Specific internal framework, hosting, and database details for TrackNTrace are **intentionally omitted** from this public case study to avoid exposing unverified or private deployment details.
+Specific internal framework, hosting, and database details for TrackNTrace are **intentionally omitted** from this public showcase to avoid exposing unverified or private deployment details.
 
 ---
 
@@ -123,7 +123,7 @@ Specific internal framework, hosting, and database details for TrackNTrace are *
 
 ## Screenshots
 
-No proprietary production screenshots are included in this public case study. If approved screenshots are added in the future, ensure all property names, resident/guest data, staff contacts, and internal credentials are fully redacted.
+No proprietary production screenshots are included in this public showcase. If approved screenshots are added in the future, ensure all property names, resident/guest data, staff contacts, and internal credentials are fully redacted.
 
 ---
 

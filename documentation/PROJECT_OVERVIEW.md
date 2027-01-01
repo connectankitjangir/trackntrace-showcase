@@ -24,4 +24,4 @@
 
 ## Scope Discipline
 
-This public case study documents strictly verified capabilities and scale (`1,000+ users` across hotels and residential societies). No unverified modules, third-party integrations, SLA numbers, or internal implementation details are assumed or invented.
+This public showcase documents strictly verified capabilities and scale (`1,000+ users` across hotels and residential societies). No unverified modules, third-party integrations, SLA numbers, or internal implementation details are assumed or invented.
